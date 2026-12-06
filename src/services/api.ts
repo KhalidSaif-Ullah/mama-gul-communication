@@ -7,7 +7,7 @@ import {
 
 import { auth } from '../firebaseConfig';
 
-export const API_URL = 'https://mama-gul-backend.vercel.app/api';
+export const API_URL = "https://mama-gul-backend.vercel.app/api";
 
 export type UserRole = 'customer' | 'admin';
 
