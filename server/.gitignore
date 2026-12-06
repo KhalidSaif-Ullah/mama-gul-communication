@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase Admin credentials
+service-account*.json
+*serviceAccount*.json
+firebase-adminsdk*.json
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store

@@ -41,3 +41,17 @@ example
 # generated native folders
 /ios
 /android
+# Private Firebase credentials and environment files
+.env
+.env.*
+**/.env
+**/.env.*
+serviceAccountKey.json
+**/serviceAccountKey.json
+
+# Temporary backups
+*backup*
+*.bak
+
+# Nested dependencies
+**/node_modules/
