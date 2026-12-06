@@ -1,4 +1,3 @@
-
 import {
   getIdToken,
   signInWithCustomToken,
