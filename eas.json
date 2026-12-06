@@ -12,7 +12,28 @@
       }
     },
     "preview": {
-      "distribution": "internal"
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "admin": {
+      "distribution": "internal",
+      "env": {
+        "APP_VARIANT": "admin"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "customer": {
+      "distribution": "internal",
+      "env": {
+        "APP_VARIANT": "customer"
+      },
+      "android": {
+        "buildType": "apk"
+      }
     },
     "production": {
       "autoIncrement": true

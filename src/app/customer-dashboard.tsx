@@ -379,7 +379,7 @@ export default function CustomerDashboard() {
   }
 
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
       <View style={styles.header}>
         <View>
           <View style={styles.brandBlock}>

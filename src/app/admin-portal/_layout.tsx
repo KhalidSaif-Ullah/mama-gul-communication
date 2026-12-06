@@ -129,7 +129,7 @@ export default function AdminPortalLayout() {
   }
 
   return (
-    <SafeAreaView style={styles.container} edges={['top']}>
+    <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
       <AppHeader
         onAccount={handleAccount}
         onLogout={handleLogout}
